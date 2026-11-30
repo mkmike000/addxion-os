@@ -51,7 +51,7 @@ Persistente Lernresource im Repo: `docs/frameworks/`.
 - Signal: Catalog als Single Source of Truth
 - Strategy / Operator: Entscheidung vs. Ausführung
 - Execution: Orders + Reconciliation + Modi (ExecutionMode ist Quelle der Wahrheit)
-- Risk: Unit + Portfolio
+- Risk: Unit + Portfolio (hart, Circuit-Breaker)
 - Data: CatalogStore (In-Memory) + Persistence (Timescale via Neon)
 - Runtime: kontinuierlicher Loop
 - Observability: Portfolio-Snapshot + SystemState für die App
@@ -71,6 +71,8 @@ Decision: [trading-strategy-validation](../decisions/trading-strategy-validation
 - SignalUnit berechnet es bevorzugt auf 4h/1d closed bars.
 - `docs/validation.md` + Framework-Update: Scorecard und kritische Hinweise.
 - MeanReversion-Beispiel mit Warnung und Regime-Platzhalter.
+- `scripts/walk_forward.py`: Sliding-Window auf OHLCV, Fees immer abgezogen, die meisten Fenster sterben.
+- `risk/portfolio.py`: High-Water-Mark Drawdown, Exposure, Daily-Loss, Circuit-Breaker (nicht verhandelbar, Reset nur manuell).
 
 # Stack
 
