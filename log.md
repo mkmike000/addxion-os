@@ -4,6 +4,7 @@ Agenten-Digest. Neueste oben. Git bleibt die Versionierung. Eine Chronik: ab 202
 
 ## 2026-11-30
 
+- done: Einfache Prometheus-Metrics auf `/metrics` (stdlib, kein externes Package). Health-Critical löst ebenfalls Webhook-Alert aus. Roadmap Phase 3 abgehakt.
 - done: Strukturierte Logs (JSON-Zeilen, stdlib) und optionaler Webhook-Alert bei Circuit-Breaker. Env `ADDXION_TRADING_ALERT_WEBHOOK`. Keine Secrets in Logs. Roadmap Phase 3/5 aktualisiert.
 - done: PortfolioRisk im Cycle verdrahtet (vor jedem Entry geprüft, Alert bei Breaker). StatsBot rechnet basic PnL/Win-Rate aus den close-Trades der Unit. Roadmap aktualisiert.
 - done: Portfolio-Risk (High-Water-Mark, Exposure, Daily-Loss, Circuit-Breaker) und Walk-Forward-Script in addxion-trading. Grenzen nicht verhandelbar. Roadmap Phase 3 teilweise abgehakt.
