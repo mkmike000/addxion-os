@@ -28,3 +28,4 @@ Bewusste Festlegungen.
 * [Computer-Use](computer-use.md) — später: Hosted Browser first, Desktop später
 * [Isolate Cloud](isolate-cloud.md) — Käfig-Fabrik für Skalierung (nicht OrbStack allein)
 * [Agentic Finances vs Trading](agentic-trading-rails.md) — Billing · Venues · A2A-Value
+* [Rigorous Strategy Validation](trading-strategy-validation.md) — Walk-Forward, Regime, Edge für addxion-trading

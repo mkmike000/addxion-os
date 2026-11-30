@@ -4,7 +4,7 @@ title: addxion-trading
 description: Modulare Algotrading-Plattform (Python). Venues für Agentic Trading. Darstellung in addxion-app.
 status: active
 owner: mike
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [platform, trading, agentic]
 sources:
   - id: trading-repo
@@ -59,6 +59,11 @@ Persistente Lernresource im Repo: `docs/frameworks/`.
 - Venues & Asset Classes: Multi-Asset / Multi-Venue Struktur
 
 Details: [addxion-trading docs/frameworks](https://github.com/mkmike000/addxion-trading/tree/main/docs/frameworks).
+
+# Strategie-Validierung (ab 2026-11-30)
+
+Harte Gates vor Live: Walk-Forward, closed bars, realistische Fees, strukturelle Edge, Regime-Mapping.  
+Decision: [trading-strategy-validation](../decisions/trading-strategy-validation.md).
 
 # Stack
 
@@ -243,5 +248,6 @@ Die neuen Begriffe (Execution, Reconciliation, Position, Runtime, Observability,
 # Related
 
 - Decision: [Agentic Trading Rails](../decisions/agentic-trading-rails.md)
+- Decision: [trading-strategy-validation](../decisions/trading-strategy-validation.md)
 - Roadmap: `docs/roadmap.md` im Repo + Web-Ansicht unter `/operators/roadmap`
 - App: [addxion-app](https://github.com/mkmike000/addxion-app) — Tab Trading ab `8ec10c1`

@@ -2,6 +2,10 @@
 
 Agenten-Digest. Neueste oben. Git bleibt die Versionierung. Eine Chronik: ab 2026-08 diese SSOT; davor die alte Docs-Chronik, verdichtet.
 
+## 2026-11-30
+
+- decision: `wiki/decisions/trading-strategy-validation.md` — Walk-Forward als Standard, Regime-Mapping, strukturelle Edge, realistische Kosten. Die meisten Strategien sterben. Rohquelle RohOnChain-Threads. Plattform-Seite verlinkt.
+
 ## 2026-11-27
 
 - done: addxion-trading läuft als Container in OrbStack auf dem Operator-Host (Mac Mini), neben dem Kernel. Ports: Host 8000, Laptop im Tailnet `100.122.177.104:8000`, Kernel `trading:8000` im gemeinsamen Docker-Netz. Kein venv, weil der Host Python 3.9 hat und `pyproject` `>=3.11` verlangt.
