@@ -65,6 +65,13 @@ Details: [addxion-trading docs/frameworks](https://github.com/mkmike000/addxion-
 Harte Gates vor Live: Walk-Forward, closed bars, realistische Fees, strukturelle Edge, Regime-Mapping.  
 Decision: [trading-strategy-validation](../decisions/trading-strategy-validation.md).
 
+**Umgesetzt (2026-11-30):**
+- `signal/regime.py`: einfacher Klassifizierer (trending / mean_reverting / high_vol / crisis / unknown). Heuristik, bewusst starr, dokumentiert als Risiko.
+- Catalog hat Feld `regime`.
+- SignalUnit berechnet es bevorzugt auf 4h/1d closed bars.
+- `docs/validation.md` + Framework-Update: Scorecard und kritische Hinweise.
+- MeanReversion-Beispiel mit Warnung und Regime-Platzhalter.
+
 # Stack
 
 - Python 3.11+

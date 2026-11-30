@@ -4,6 +4,7 @@ Agenten-Digest. Neueste oben. Git bleibt die Versionierung. Eine Chronik: ab 202
 
 ## 2026-11-30
 
+- done: Regime-Klassifizierer und Validierungs-Gates in addxion-trading umgesetzt (`signal/regime.py`, Catalog.regime, docs/validation.md). Heuristik bewusst einfach und kritisch dokumentiert. Decision trading-strategy-validation bleibt gültig.
 - decision: `wiki/decisions/trading-strategy-validation.md` — Walk-Forward als Standard, Regime-Mapping, strukturelle Edge, realistische Kosten. Die meisten Strategien sterben. Rohquelle RohOnChain-Threads. Plattform-Seite verlinkt.
 
 ## 2026-11-27
