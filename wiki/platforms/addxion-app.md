@@ -5,7 +5,7 @@ aliases: [XI Desktop, XI Dev, native Operator-Konsole, GPUI-Konsole]
 description: Native Operator-Konsole (Rust, GPUI). Zeigt Kernel und Trading-Service, ersetzt keine Web-Fläche.
 status: active
 owner: mike
-updated: 2026-11-24
+updated: 2026-12-01
 tags: [platform, gpui, rust, desktop, xi]
 sources:
   - id: app-repo
@@ -33,13 +33,13 @@ Entscheidung: [XI Clients](../decisions/xi-clients.md).
 | Crate | Rolle |
 | --- | --- |
 | `xi-client` | HTTP + SSE zum XI-Kernel. Vertrag wie `@addxion/xi/core`, JSON-Envelope `{success,data,error}` |
-| `xi-trading-client` | HTTP zum `addxion-trading` FastAPI. Rohes JSON, eigener Fehlermapper |
+| `xi-trading-client` | HTTP zum `addxion-trading` FastAPI. Rohes JSON, eigener Fehlermapper. Ab 2026-12-01: `metrics_raw()` für `/metrics`. |
 | `xi-desktop` | Die App: Workbench, Tabs, Theme, Texte |
 
 Beide Clients sind blockierend (`reqwest::blocking`) und ohne UI, damit sie ohne GPUI testbar
 bleiben. Aufrufe laufen in einem Thread, die UI bekommt das Ergebnis über einen Slot zurück.
 
-# Tabs (Stand 2026-11-24)
+# Tabs (Stand 2026-12-01)
 
 | Tab | Quelle | Inhalt |
 | --- | --- | --- |
@@ -49,7 +49,8 @@ bleiben. Aufrufe laufen in einem Thread, die UI bekommt das Ergebnis über einen
 | Rezepte | Kernel | Rezepte, Pipeline-Läufe mit Freigabe |
 | Paper | Kernel | Trockenlauf, Score + PnL |
 | Handelsplatz | Kernel (`/api/v1/venues/book`) | Orderbuch, Live-Zyklus |
-| Trading | `addxion-trading` (`https://trading.addxion.ai`) | Portfolio, SystemState, Units; Unit-Pause und Not-Aus schaltbar |
+| Trading | `addxion-trading` (`https://trading.addxion.ai`) | Portfolio, SystemState, Units, PortfolioRisk-Status (via Overview). Unit-Pause und Not-Aus schaltbar. |
+| Catalog | `addxion-trading` | Indikatoren + Datenqualität |
 
 „Handelsplatz" und „Trading" sind **zwei verschiedene Datenwege** und bleiben getrennt. Der
 Kopf der App zeigt je nach Tab die passenden Felder (Kernel-Adresse + Mandant, oder

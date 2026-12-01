@@ -4,6 +4,7 @@ Agenten-Digest. Neueste oben. Git bleibt die Versionierung. Eine Chronik: ab 202
 
 ## 2026-12-01
 
+- done: `xi-trading-client` hat `metrics_raw()` für `/metrics`. PortfolioRisk-Status ist bereits über Overview verfügbar. App kann die Zahlen im Trading-Tab zeigen.
 - done: Tests für PortfolioRisk (Exposure/Drawdown/Daily-Loss/Reset) und Metrics-Endpoint (`tests/test_portfolio_risk.py`). Roadmap Phase 5 aktualisiert.
 
 ## 2026-11-30
