@@ -2,6 +2,10 @@
 
 Agenten-Digest. Neueste oben. Git bleibt die Versionierung. Eine Chronik: ab 2026-08 diese SSOT; davor die alte Docs-Chronik, verdichtet.
 
+## 2026-12-01
+
+- done: Tests für PortfolioRisk (Exposure/Drawdown/Daily-Loss/Reset) und Metrics-Endpoint (`tests/test_portfolio_risk.py`). Roadmap Phase 5 aktualisiert.
+
 ## 2026-11-30
 
 - done: Einfache Prometheus-Metrics auf `/metrics` (stdlib, kein externes Package). Health-Critical löst ebenfalls Webhook-Alert aus. Roadmap Phase 3 abgehakt.
