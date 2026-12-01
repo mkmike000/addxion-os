@@ -4,6 +4,7 @@ Agenten-Digest. Neueste oben. Git bleibt die Versionierung. Eine Chronik: ab 202
 
 ## 2026-12-01
 
+- done: Offene Roadmap-Punkte kritisch abgearbeitet. ATR + Volumen-Reliability (Coinbase 40), Strategie-Registry, CatalogValidator vor Publish verdrahtet, Versionierung bereits vorhanden. Backtesting-Parität und weitere Asset-Klassen bewusst später. Roadmap und validation.md aktualisiert.
 - done: PortfolioRisk-Status (Circuit-Breaker, Drawdown, Daily-Loss) wird über `/overview` im Trading-Tab der App angezeigt. Client holt Overview mit. Chips + Alert + KPIs.
 - done: `xi-trading-client` hat `metrics_raw()` für `/metrics`. PortfolioRisk-Status ist bereits über Overview verfügbar. App kann die Zahlen im Trading-Tab zeigen.
 - done: Tests für PortfolioRisk (Exposure/Drawdown/Daily-Loss/Reset) und Metrics-Endpoint (`tests/test_portfolio_risk.py`). Roadmap Phase 5 aktualisiert.
